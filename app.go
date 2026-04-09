@@ -4,7 +4,7 @@ import "fmt"
 
 func main() {
 
-	name := "docia";
-	sentenceObj := " is the prettiest girl in the world"
+	name := "holali";
+	sentenceObj := " works at Dexwin Tech."
 	fmt.Println( name + sentenceObj)
 }
